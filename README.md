@@ -109,7 +109,7 @@ Hit-Factory-Spotify-EDA/
 ├── analysis.py
 ├── dashboard.py
 ├── index.html
-├── styles.css
+├── style.css
 ├── README.md
 └── requirements.txt
 ```
