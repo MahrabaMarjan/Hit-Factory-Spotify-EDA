@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HitFactory | Spotify Data Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:ital,wght@0,700;0,800;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ HEADER ============ -->
+    <header class="site-header">
+      <a class="brand" href="#overview" aria-label="HitFactory home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M4 9.2c5.2-1.4 11.2-.9 16 1.6M5 13.4c4.2-1.1 8.9-.7 12.6 1.4M6 17.3c3.3-.8 6.6-.5 9.4 1"
+            />
+          </svg>
+        </span>
+        <span class="brand-name">HIT<span>FACTORY</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a class="nav-link is-active" href="#overview">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z" fill="currentColor" />
+          </svg>
+          Overview
+        </a>
+        <a class="nav-link" href="#market">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M4 20h3V11H4zm6 0h3V4h-3zm6 0h3v-6h-3z"
+              fill="currentColor"
+            />
+          </svg>
+          Market Analysis
+        </a>
+        <a class="nav-link" href="#genres">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M9 18V6l10-2v12"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+            <circle cx="6.5" cy="18" r="2.5" fill="currentColor" />
+            <circle cx="16.5" cy="16" r="2.5" fill="currentColor" />
+          </svg>
+          Genres
+        </a>
+        <a class="nav-link" href="#formula">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M9 21h6M10 17h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          Hit Formula
+        </a>
+      </nav>
+
+      <span class="badge badge-header">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <ellipse cx="12" cy="6" rx="7" ry="3" fill="currentColor" />
+          <path
+            d="M5 10c0 1.7 3.1 3 7 3s7-1.3 7-3v4c0 1.7-3.1 3-7 3s-7-1.3-7-3zm0 6c0 1.7 3.1 3 7 3s7-1.3 7-3v2c0 1.7-3.1 3-7 3s-7-1.3-7-3z"
+            fill="currentColor"
+          />
+        </svg>
+        SPOTIFY DATA PROJECT
+      </span>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="overview">
+        <div class="hero-copy">
+          <span class="badge">MUSIC INDUSTRY • DATA ANALYTICS</span>
+          <h1>
+            <span class="h1-line">FIND THE NEXT</span>
+            <span class="h1-line h1-accent">BIG HIT.</span>
+          </h1>
+          <span class="swoosh" aria-hidden="true"></span>
+          <p class="hero-text">
+            A data-driven exploration of Spotify tracks, music trends and genre
+            opportunities. Discover what makes a song popular.
+          </p>
+          <a class="btn" href="#market">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M4 20h3V11H4zm6 0h3V4h-3zm6 0h3v-6h-3z"
+                fill="currentColor"
+              />
+            </svg>
+            EXPLORE THE DATA
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M5 12h14M13 6l6 6-6 6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <!-- sound-wave bars -->
+          <div class="wave wave-left"></div>
+          <div class="wave wave-right"></div>
+
+          <!-- headphones -->
+          <svg class="headphones" viewBox="0 0 400 400">
+            <defs>
+              <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2a2f2c" />
+                <stop offset="1" stop-color="#050606" />
+              </linearGradient>
+              <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#1b1f1d" />
+                <stop offset="1" stop-color="#0a0c0b" />
+              </linearGradient>
+            </defs>
+            <!-- headband -->
+            <path
+              d="M70 230C40 90 150 20 235 40c70 16 115 80 100 190"
+              fill="none"
+              stroke="#22c55e"
+              stroke-width="3"
+              opacity=".6"
+            />
+            <path
+              d="M82 230C58 108 150 38 232 56c62 14 100 72 88 174"
+              fill="none"
+              stroke="url(#band)"
+              stroke-width="26"
+              stroke-linecap="round"
+            />
+            <!-- left cup -->
+            <ellipse
+              cx="95"
+              cy="265"
+              rx="62"
+              ry="92"
+              fill="url(#cup)"
+              stroke="#22c55e"
+              stroke-opacity=".35"
+              stroke-width="2"
+            />
+            <ellipse cx="108" cy="265" rx="44" ry="72" fill="#070808" />
+            <!-- right cup -->
+            <ellipse
+              cx="300"
+              cy="250"
+              rx="66"
+              ry="100"
+              fill="url(#cup)"
+              stroke="#22c55e"
+              stroke-opacity=".4"
+              stroke-width="2"
+            />
+            <ellipse
+              cx="284"
+              cy="250"
+              rx="52"
+              ry="82"
+              fill="#070808"
+              stroke="#2eea6f"
+              stroke-width="5"
+            />
+            <ellipse
+              cx="284"
+              cy="250"
+              rx="52"
+              ry="82"
+              fill="none"
+              stroke="#2eea6f"
+              stroke-width="12"
+              opacity=".25"
+            />
+          </svg>
+
+          <!-- Spotify orb -->
+          <div class="orb">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M3.8 8.6c5.6-1.6 12-1.1 16.9 1.7M4.8 12.9c4.6-1.2 9.6-.8 13.6 1.5M5.8 17c3.6-.9 7.2-.6 10.2 1.1"
+              />
+            </svg>
+          </div>
+
+          <span class="note note-1">♫</span>
+          <span class="note note-2">♫</span>
+          <span class="note note-3">♫</span>
+          <span class="note note-4">♫</span>
+
+          <div class="hero-tag">
+            <p class="tag-title">DATA MEETS MUSIC</p>
+            <p class="tag-sub">01 / THE HIT FACTORY</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECT ============ -->
+      <section class="project" id="market">
+        <div class="project-intro">
+          <span class="badge badge-sm">THE PROJECT</span>
+          <h2>Behind Every Hit, There’s <span>Data.</span></h2>
+          <p>
+            We analyse Spotify’s music catalogue to discover patterns in
+            popularity, sound characteristics and genre performance.
+          </p>
+          <span class="intro-line" aria-hidden="true"></span>
+        </div>
+
+        <ul class="cards">
+          <a
+            href="http://localhost:8501/#explore-market"
+            target="_blank"
+            class="card dashboard-link"
+            id="genres-card"
+          >
+            <span class="card-num">01</span>
+            <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M3 21h4v-7H3zm7 0h4V9h-4zm7 0h4V3h-4z"
+                fill="currentColor"
+              />
+            </svg>
+            <h3>Explore the Market</h3>
+            <p>Understand track popularity and audio feature distributions.</p>
+          </a>
+          <li class="card">
+            <a
+              href="	http://localhost:8501/#discover-genres"
+              target="_blank"
+              class="dashboard-link"
+            >
+              <span class="card-num">02</span>
+              <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M9 18V5l11-2v13"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linejoin="round"
+                />
+                <circle cx="6" cy="18" r="3" fill="currentColor" />
+                <circle cx="17" cy="16" r="3" fill="currentColor" />
+              </svg>
+              <h3>Discover Genres</h3>
+              <p>Compare genres and identify promising categories.</p>
+            </a>
+          </li>
+          <li class="card">
+            <a
+              href="http://localhost:8501/#find-the-hit-formula"
+              target="_blank"
+              class="dashboard-link"
+            >
+              <span class="card-num">03</span>
+              <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M9 21h6M10 18h4M12 2a7 7 0 0 0-4 12.7c.7.5 1 1.3 1 2.3h6c0-1 .3-1.8 1-2.3A7 7 0 0 0 12 2z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <h3>Find the Formula</h3>
+              <p>Investigate relationships between features and popularity.</p>
+            </a>
+          </li>
+
+       <li class="card">
+  <a
+    href="	http://localhost:8501/#make-decisions"
+    target="_blank"
+    class="dashboard-link"
+  >
+    <span class="card-num">04</span>
+
+    <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"
+    fill="none"
+    stroke="#1DB954"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M7 6H4v3a4 4 0 0 0 4 4M17 6h3v3a4 4 0 0 1-4 4"
+    fill="none"
+    stroke="#1DB954"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
+
+    <h3>Make Decisions</h3>
+    <p>Turn insights into strategic signing recommendations.</p>
+  </a>
+</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+      <span class="brand-name brand-name-sm">HIT<span>FACTORY</span></span>
+      <span class="divider" aria-hidden="true"></span>
+      <p class="footer-tagline">TURNING MUSIC DATA INTO BUSINESS INSIGHTS.</p>
+      <p class="footer-note">A STUDENT DATA ANALYTICS PROJECT</p>
+    </footer>
+  </body>
+</html>
